@@ -2,7 +2,7 @@
 ### CAT 1 Practical Submission
 
 **Name:** Afrah Khan  
-**Registration Number:** [Your Registration Number]  
+**Registration Number:** 24MIP10035  
 **Course Code:** CSA3007  
 **Course Name:** Deep Learning  
 
